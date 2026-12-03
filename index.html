@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>QS Holdings | Lower instalments and debt review removal</title>
+<meta name="description" content="QS Holdings helps South Africans get a reduced monthly debt instalment and have debt review removed, so they can access credit again. Free assessment: 021 017 2190.">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<meta property="og:title" content="QS Holdings | Repair your credit">
+<meta property="og:description" content="A lower monthly instalment, and debt review removed so you can access credit again.">
+<meta property="og:image" content="https://qsholdings.co.za/assets/couple.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700&family=Tinos:wght@700&display=swap" rel="stylesheet">
+<style>
+  /* Layout: brand header, split hero (headline left, photo right like the Facebook cover), two service cards, steps, checklist, contact form */
+  :root{
+    --navy:#012a6f; --navy-2:#0b3a8a; --blue:#0285e1; --sky:#8fd0f7; --sky-soft:#e6f4fd;
+    --ink:#14213d; --text:#4a5568; --muted:#7a8597; --dots:#a0abc1; --line:#e3e8f0;
+    --bg:#ffffff; --bg-2:#f4f7fb;
+    --display:"Anton","Impact","Arial Narrow",sans-serif;
+    --body:"Barlow",-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+    --serif:"Tinos","Times New Roman",serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 var(--body)}
+  img{max-width:100%;display:block}
+  a{color:var(--blue)}
+  .wrap{max-width:1160px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+  h1,h2,h3{color:var(--navy);margin:0;text-wrap:balance}
+  h2{font:400 clamp(34px,5vw,52px)/1.02 var(--display);text-transform:uppercase;letter-spacing:.3px}
+  h3{font:700 21px/1.25 var(--body)}
+  .eyebrow{font:700 13px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin:0 0 12px}
+  .lede{font-size:19px;color:var(--text);max-width:60ch;margin:14px 0 0}
+  section{padding-block:80px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 26px;border-radius:999px;font:700 16px/1 var(--body);text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s,background .15s}
+  .btn:hover{transform:translateY(-1px)}
+  .btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+  .btn-primary{background:var(--navy);color:#fff}
+  .btn-primary:hover{background:var(--navy-2)}
+  .btn-ghost{border-color:var(--navy);color:var(--navy);background:#fff}
+  .btn-wa{background:#1fa855;color:#fff}
+
+  /* header */
+  .top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+  body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:21;background:#fff}
+  .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:12px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+  .brand img{width:44px;height:44px}
+  .brand span{font:700 24px/1 var(--serif);color:var(--navy);letter-spacing:.5px;white-space:nowrap}
+  nav{display:flex;align-items:center;gap:26px}
+  nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15.5px}
+  nav a:hover{color:var(--blue)}
+  .call{padding:11px 18px;font-size:15px}
+  @media (max-width:900px){ nav .navlink{display:none} }
+  .call .short{display:none}
+  @media (max-width:520px){ .call .long{display:none} .call .short{display:inline} }
+  @media (max-width:420px){ .brand span{font-size:20px} .call{padding:10px 14px} }
+
+  /* hero */
+  .hero{padding-block:0;background:linear-gradient(90deg,#fff 0 55%,var(--bg-2) 55%)}
+  .hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:40px;min-height:560px}
+  .hero-copy{padding-block:56px;min-width:0;position:relative}
+  .hero h1{font:400 clamp(58px,9vw,104px)/.92 var(--display);text-transform:uppercase;letter-spacing:.5px}
+  .hero h1 .hl{display:inline-block;background:var(--sky);padding:2px 14px 0;margin-top:8px}
+  .hero .lede{font-size:clamp(18px,2vw,21px);font-weight:500;color:#566176}
+  .tag{display:inline-block;margin-top:18px;background:var(--navy);color:#fff;font:700 15px/1 var(--body);padding:9px 16px;border-radius:999px}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .hero-photo{position:relative;align-self:stretch;min-width:0}
+  .hero-photo .ph{position:absolute;inset:0;border-radius:0 0 0 220px;overflow:hidden;box-shadow:-10px 0 0 var(--blue)}
+  .hero-photo .ph img{width:100%;height:100%;object-fit:cover;object-position:40% 50%}
+  .badge{position:absolute;left:-58px;bottom:70px;width:150px;height:150px;border-radius:50%;background:radial-gradient(circle at 50% 40%,#0b3a8a,#012a6f 70%);border:6px solid #fff;box-shadow:0 10px 30px rgba(1,42,111,.35);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px}
+  .badge b{font:400 22px/1 var(--display);text-transform:uppercase;letter-spacing:.5px}
+  .badge i{font:700 11px/1 var(--body);font-style:normal;background:var(--blue);padding:6px 10px;border-radius:999px;letter-spacing:.08em}
+  .dots{position:absolute;width:92px;height:72px;background-image:radial-gradient(var(--dots) 2.5px,transparent 3px);background-size:18px 18px;opacity:.9}
+  .hero-copy .dots{right:10px;bottom:46px}
+  @media (max-width:860px){
+    .hero{background:#fff}
+    .hero .wrap{grid-template-columns:1fr;gap:0;min-height:0}
+    .hero-photo{height:300px;order:-1;margin:0 calc(-1 * max(20px,env(safe-area-inset-left,0px)))}
+    .hero-photo .ph{border-radius:0 0 0 120px;box-shadow:none}
+    .badge{left:auto;right:20px;bottom:-44px;width:116px;height:116px}
+    .badge b{font-size:17px}
+    .hero-copy{padding-top:68px}
+    .hero-copy .dots{display:none}
+  }
+
+  /* trust strip */
+  .strip{background:var(--navy);color:#dfe8f7;padding-block:22px}
+  .strip .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 28px;font-weight:600}
+  .strip span{display:flex;align-items:center;gap:10px}
+  .strip span::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--sky);flex:none}
+
+  /* services */
+  .services{background:#fff}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
+  .svc{border:1px solid var(--line);border-radius:18px;padding:34px 32px;background:#fff;position:relative;overflow:hidden;min-width:0}
+  .svc::after{content:"";position:absolute;right:-60px;top:-60px;width:180px;height:180px;border-radius:50%;background:var(--sky-soft)}
+  .svc .num{font:400 15px/1 var(--display);letter-spacing:.1em;color:var(--blue);position:relative;z-index:1}
+  .svc h3{font:400 34px/1.02 var(--display);text-transform:uppercase;margin:10px 0 14px;position:relative;z-index:1}
+  .svc p{margin:0 0 14px;position:relative;z-index:1}
+  .svc ul{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px;position:relative;z-index:1}
+  .svc li{display:flex;gap:10px;align-items:flex-start;color:var(--ink);font-weight:500}
+  .svc li::before{content:"";flex:none;width:20px;height:20px;margin-top:3px;border-radius:50%;background:var(--blue) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-7' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/20px no-repeat}
+  .svc.feature{background:var(--navy);border-color:var(--navy);color:#cfdbf0}
+  .svc.feature::after{background:rgba(143,208,247,.14)}
+  .svc.feature h3,.svc.feature li{color:#fff}
+  .svc.feature .num{color:var(--sky)}
+  .svc.feature li::before{background-color:var(--sky);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-7' fill='none' stroke='%23012a6f' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+  @media (max-width:860px){ .grid2{grid-template-columns:1fr} }
+
+  /* outcome */
+  .outcome{background:var(--bg-2)}
+  .outcome .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+  .journey{display:grid;gap:0;position:relative;min-width:0}
+  .journey div{display:grid;grid-template-columns:56px 1fr;gap:16px;padding:14px 0;position:relative}
+  .journey div::before{content:"";position:absolute;left:27px;top:56px;bottom:-14px;width:2px;background:var(--dots)}
+  .journey div:last-child::before{display:none}
+  .journey em{font-style:normal;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:400 20px/1 var(--display);background:#fff;color:var(--navy);border:2px solid var(--line);position:relative;z-index:1}
+  .journey div:last-child em{background:var(--blue);border-color:var(--blue);color:#fff}
+  .journey b{display:block;color:var(--ink);font-size:18px;margin-top:4px}
+  .journey span{display:block;color:var(--text);font-size:15.5px}
+  @media (max-width:860px){ .outcome .wrap{grid-template-columns:1fr;gap:32px} }
+
+  /* steps */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:40px}
+  .step{border-top:4px solid var(--navy);padding-top:18px;min-width:0}
+  .step:nth-child(2){border-color:var(--navy-2)} .step:nth-child(3){border-color:#0560b8} .step:nth-child(4){border-color:var(--blue)}
+  .step .n{font:400 44px/1 var(--display);color:var(--sky)}
+  .step h3{margin:8px 0 8px}
+  .step p{margin:0;font-size:16px}
+  @media (max-width:900px){ .steps{grid-template-columns:1fr 1fr} }
+  @media (max-width:520px){ .steps{grid-template-columns:1fr} }
+
+  /* fit */
+  .fit{background:var(--bg-2)}
+  .checks{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+  .check{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;min-width:0}
+  .check h3{font-size:18px;margin-bottom:6px}
+  .check p{margin:0;font-size:15.5px}
+  @media (max-width:900px){ .checks{grid-template-columns:1fr 1fr} }
+  @media (max-width:560px){ .checks{grid-template-columns:1fr} }
+
+  /* quote band */
+  .band{background:linear-gradient(110deg,var(--navy) 0 60%,#0560b8);color:#fff;padding-block:64px}
+  .band .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
+  .band p{font:400 clamp(28px,4vw,40px)/1.1 var(--display);text-transform:uppercase;margin:0;max-width:22ch}
+  .band .btn-primary{background:#fff;color:var(--navy)}
+
+  /* contact */
+  .contact .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+  .contact-list{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:14px}
+  .contact-list li{display:flex;flex-direction:column}
+  .contact-list small{font-weight:700;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .contact-list a,.contact-list strong{font-size:20px;font-weight:700;color:var(--navy);text-decoration:none}
+  form{background:var(--bg-2);border:1px solid var(--line);border-radius:18px;padding:28px;min-width:0}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .row>div{min-width:0}
+  label{display:block;font-weight:600;color:var(--ink);font-size:15px;margin:14px 0 6px}
+  input,select,textarea{width:100%;padding:13px 14px;border:1px solid #cbd4e1;border-radius:10px;font:16px var(--body);color:var(--ink);background:#fff}
+  textarea{min-height:96px;resize:vertical}
+  .hp{position:absolute;left:-9999px}
+  .form-note{font-size:13.5px;color:var(--muted);margin:12px 0 0}
+  .form-msg{margin-top:14px;font-weight:600;display:none}
+  .form-msg.ok{display:block;color:#167a3e} .form-msg.err{display:block;color:#b3362b}
+  form .btn{width:100%;margin-top:18px}
+  @media (max-width:860px){ .contact .wrap{grid-template-columns:1fr;gap:32px} }
+  @media (max-width:480px){ .row{grid-template-columns:1fr} }
+
+  footer{background:#0a1a3d;color:#b7c3da;padding-block:40px;font-size:14.5px}
+  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
+  footer .brand span{color:#fff}
+  footer a{color:#d8e4f7}
+  footer p{margin:6px 0 0}
+  .fine{font-size:13px;color:#8796b3;max-width:70ch}
+
+  .wa-float{position:fixed;right:calc(18px + env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:30;width:58px;height:58px;border-radius:50%;background:#1fa855;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+  .wa-float svg{width:30px;height:30px}
+  @media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} .btn{transition:none} }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="QS Holdings home"><img src="/assets/qs-mark.png" alt=""><span>QS HOLDINGS</span></a>
+    <nav aria-label="Main">
+      <a class="navlink" href="#services">Our services</a>
+      <a class="navlink" href="#how">How it works</a>
+      <a class="navlink" href="#contact">Contact</a>
+      <a class="btn btn-primary call" href="tel:+27210172190"><span class="long">Call 021 017 2190</span><span class="short">Call us</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-copy">
+        <div class="dots" aria-hidden="true"></div>
+        <p class="eyebrow">Debt help that gets you back to credit</p>
+        <h1>Repair your<br><span class="hl">credit</span></h1>
+        <p class="lede">We get your monthly debt instalment <strong>reduced</strong>, and we get your <strong>debt review removed</strong>, so you can access credit again.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#contact">Get a free assessment</a>
+          <a class="btn btn-wa" href="https://wa.me/27748297597?text=Hi%20QS%20Holdings%2C%20I%27d%20like%20a%20free%20assessment." target="_blank" rel="noopener">WhatsApp us</a>
+        </div>
+        <span class="tag">#BetterFuture</span>
+      </div>
+      <div class="hero-photo">
+        <div class="ph"><img src="/assets/couple.jpg" alt="A smiling couple relaxing at home with coffee" width="508" height="477" fetchpriority="high"></div>
+        <div class="badge" aria-hidden="true"><b>Credit<br>repair</b><i>GUIDANCE</i></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip">
+    <div class="wrap">
+      <span>A lower monthly instalment</span>
+      <span>Debt review removed</span>
+      <span>Back to accessing credit</span>
+      <span>Free, no-obligation assessment</span>
+    </div>
+  </div>
+
+  <section class="services" id="services">
+    <div class="wrap">
+      <p class="eyebrow">What we do for you</p>
+      <h2>Two ways we get you back on your feet</h2>
+      <p class="lede">Whether your instalments are too high or debt review is keeping you from getting credit, we handle the creditors, the paperwork and the legal process for you.</p>
+      <div class="grid2">
+        <article class="svc">
+          <div class="num">01</div>
+          <h3>A reduced instalment</h3>
+          <p>We negotiate with your creditors to bring your monthly repayments down to an amount you can actually afford, and combine them into one monthly payment.</p>
+          <ul>
+            <li>Lower monthly instalment on your accounts</li>
+            <li>One affordable payment each month</li>
+            <li>We deal with your creditors so you don't have to</li>
+            <li>More money left over for your household</li>
+          </ul>
+        </article>
+        <article class="svc feature">
+          <div class="num">02</div>
+          <h3>Debt review removed</h3>
+          <p>If you're under debt review and want out, we take care of the full legal process to have the debt review removed and your credit bureau record updated.</p>
+          <ul>
+            <li>The debt review flag removed from your credit profile</li>
+            <li>Your record updated with the credit bureaus</li>
+            <li>Access to credit again: finance, store accounts, a car or a home</li>
+            <li>Attorneys handle the court application for you</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="outcome">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Where you end up</p>
+        <h2>From struggling to credit-active</h2>
+        <p class="lede">Debt review protects you while you pay, but it also locks you out of credit. Our goal is to get you paying less now, and getting approved again later.</p>
+      </div>
+      <div class="journey">
+        <div><em>1</em><p><b>Instalments too high, calls every day</b><span>Too many accounts, not enough left at month-end.</span></p></div>
+        <div><em>2</em><p><b>A reduced, affordable instalment</b><span>One lower payment that fits your budget.</span></p></div>
+        <div><em>3</em><p><b>Debt review removed</b><span>The flag comes off your credit bureau record.</span></p></div>
+        <div><em>4</em><p><b>Access to credit again</b><span>Free to apply for finance and build a better future.</span></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <p class="eyebrow">How it works</p>
+      <h2>Four steps, start to finish</h2>
+      <div class="steps">
+        <div class="step"><div class="n">01</div><h3>Free assessment</h3><p>We look at your accounts, your income and whether you're under debt review, at no cost to you.</p></div>
+        <div class="step"><div class="n">02</div><h3>Your plan</h3><p>We explain in plain language what we can do: lower your instalment, remove your debt review, or both.</p></div>
+        <div class="step"><div class="n">03</div><h3>We do the work</h3><p>We negotiate with your creditors and, for removals, our attorneys handle the legal application.</p></div>
+        <div class="step"><div class="n">04</div><h3>A better future</h3><p>You pay less each month, your record is updated, and you can access credit again.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="fit">
+    <div class="wrap">
+      <p class="eyebrow">Is this for you</p>
+      <h2>We can help if…</h2>
+      <div class="checks">
+        <div class="check"><h3>Your instalments are too high</h3><p>Month-end comes and there's not enough to cover your accounts and your household.</p></div>
+        <div class="check"><h3>You're stuck under debt review</h3><p>You've been under debt review for a while and want it removed.</p></div>
+        <div class="check"><h3>You keep getting declined</h3><p>Applications for loans, store cards or vehicle finance keep coming back with a "no".</p></div>
+        <div class="check"><h3>You've paid your debts down</h3><p>Your accounts are settled or nearly settled, but your record still shows debt review.</p></div>
+        <div class="check"><h3>Creditors keep calling</h3><p>You want one person to deal with your creditors on your behalf.</p></div>
+        <div class="check"><h3>You're planning a big purchase</h3><p>A home or a car, and you need access to credit to make it happen.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="band">
+    <div class="wrap">
+      <p>Pay less each month. Get your credit back.</p>
+      <a class="btn btn-primary" href="#contact">Get a free assessment</a>
+    </div>
+  </div>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Talk to us</p>
+        <h2>Get your free assessment</h2>
+        <p class="lede">Leave your details and send them to us on WhatsApp, and a consultant will call you back. No obligation, and your information stays confidential.</p>
+        <ul class="contact-list">
+          <li><small>Call</small><a href="tel:+27210172190">021 017 2190</a></li>
+          <li><small>WhatsApp</small><a href="https://wa.me/27748297597" target="_blank" rel="noopener">074 829 7597</a></li>
+          <li><small>Email</small><a href="mailto:admin@qsholdings.co.za">admin@qsholdings.co.za</a></li>
+          <li><small>Hours</small><strong>Mon–Fri, 08:00–17:00</strong></li>
+        </ul>
+      </div>
+      <form id="callback" novalidate>
+        <div class="row">
+          <div><label for="cb_name">Full name</label><input id="cb_name" name="name" autocomplete="name" required></div>
+          <div><label for="cb_phone">Phone number</label><input id="cb_phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required></div>
+        </div>
+        <label for="cb_need">What do you need help with?</label>
+        <select id="cb_need" name="need">
+          <option>A reduced instalment</option>
+          <option>Debt review removal</option>
+          <option>Both</option>
+          <option>Not sure, please advise</option>
+        </select>
+        <label for="cb_msg">Anything we should know? (optional)</label>
+        <textarea id="cb_msg" name="message"></textarea>
+        <input class="hp" id="cb_hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn btn-primary" type="submit" id="cb_btn">Send via WhatsApp</button>
+        <p class="form-note">By submitting you agree that QS Holdings may contact you about your assessment. We process your information in line with POPIA.</p>
+        <p class="form-msg" id="cb_out" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="#top"><img src="/assets/qs-mark.png" alt="" width="40" height="40"><span>QS HOLDINGS</span></a>
+      <p>Clear Solutions · Better Futures</p>
+      <p>Reg. No. 2026/749135/07</p>
+    </div>
+    <div>
+      <p><a href="tel:+27210172190">021 017 2190</a> · <a href="mailto:admin@qsholdings.co.za">admin@qsholdings.co.za</a></p>
+      <p class="fine">Debt review removal is subject to your circumstances and the outcome of the legal process. Instalment reductions depend on agreement with your credit providers. Your free assessment tells you what applies to you.</p>
+      <p>© <span id="yr">2026</span> QS Holdings</p>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/27748297597?text=Hi%20QS%20Holdings%2C%20I%27d%20like%20a%20free%20assessment." target="_blank" rel="noopener" aria-label="Chat to us on WhatsApp">
+  <svg viewBox="0 0 32 32" fill="#fff" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7c-2 0-4-.5-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-1-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5 1-1.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6 0-.9.4s-1.2 1.1-1.2 2.8 1.2 3.2 1.4 3.5 2.3 3.6 5.7 5c2.1.9 3 1 4 .8.7-.1 1.9-.8 2.2-1.5s.3-1.3.2-1.5-.2-.3-.5-.4z"/></svg>
+</a>
+
+<script>
+(function () {
+  // The callback form opens WhatsApp with the client's details filled in. No server, nothing shared with the e-signing system.
+  var WA_NUMBER = "27748297597";
+  document.getElementById("yr").textContent = new Date().getFullYear();
+  var form = document.getElementById("callback"), out = document.getElementById("cb_out");
+  function msg(cls, html) { out.className = "form-msg " + cls; out.innerHTML = html; }
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var name = form.name.value.trim(), phone = form.phone.value.replace(/[^\d+ ]/g, "").trim();
+    if (name.length < 2 || phone.replace(/\D/g, "").length < 9) { msg("err", "Please enter your name and a phone number we can call."); return; }
+    if (form.website.value) return;
+    var text = "Hi QS Holdings, I'd like a free assessment.\nName: " + name + "\nPhone: " + phone + "\nHelp with: " + form.need.value +
+      (form.message.value.trim() ? "\nMessage: " + form.message.value.trim() : "");
+    var url = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(text);
+    var w = window.open(url, "_blank"); if (w) { try { w.opener = null; } catch (x) {} }
+    msg("ok", "Thank you, " + name.split(" ")[0] + ". Press send in WhatsApp and a consultant will call you back. " +
+      (w ? "" : "<a href=\"" + url + "\" target=\"_blank\" rel=\"noopener\">Open WhatsApp</a>"));
+  });
+})();
+</script>
+</body>
+</html>
